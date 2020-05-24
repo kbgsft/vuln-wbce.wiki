@@ -1,12 +1,12 @@
 Discoverer : xcuter in NBP (NAVER BUSINESS PLATFORM - https://www.ncloud.com)
 
-1. Upload malicious .php file as .jpg
+# 1. Upload malicious .php file as .jpg
 ![](https://github.com/kbgsft/vuln-wbce/blob/master/1.upload.png)
 
-2. Change the file name to "xxx.ph" and the extension to "p"
+# 2. Change the file name to "xxx.ph" and the extension to "p"
 ![](https://github.com/kbgsft/vuln-wbce/raw/master/2.rename.png)
 
-3. Direct access to uploaded and renamed file
+# 3. Direct access to uploaded and renamed file
 ![](https://github.com/kbgsft/vuln-wbce/blob/master/3.access.png)
 
 # 4. How to find this vulnerability?
